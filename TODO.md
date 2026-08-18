@@ -3,9 +3,11 @@
   - large screen: 
     - Side: sections of the article -> click: go to secion / scroll: highlight current section
     - center: content of the article
+  - Small screen: no side section
+  - Footer: info / contact
 - Home page: présenter activité
   - intro
-  - les lieux d'exercices: adresse / carte / photo / tarif
+  - les lieux d'exercices: adresse / carte / prendre rdv / photos cab / tarif
   - Contact
 - Page présentant mon parcours
 - Page présentant mon approche
